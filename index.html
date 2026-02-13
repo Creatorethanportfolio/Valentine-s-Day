@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Letter</title>
+
+  <!-- Korean cute fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Falling hearts layer (fixed, no layout push) -->
+  <div id="heartLayer" aria-hidden="true"></div>
+
+  <main class="stage">
+    <section class="envelopeWrap">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open envelope">
+        <!-- envelope parts -->
+        <div class="envBack"></div>
+        <div class="envFront"></div>
+        <div class="envFlap"></div>
+
+        <!-- text on envelope surface -->
+        <div class="envText">
+          <div class="to">To: <span class="name">Princess</span> 🎀</div>
+          <div class="from">From: <span class="name">Ethan</span> 💜</div>
+          <div class="tap">tap to open ✨</div>
+        </div>
+
+        <!-- letter paper (content hidden until YES) -->
+        <article class="paper" id="paper" aria-hidden="true">
+          <div class="paperTop">
+            <span class="badge">💌 Happy Valentine’s</span>
+            <span class="date" id="today"></span>
+          </div>
+
+          <h1 class="paperTitle">My Princess 💜</h1>
+
+          <div class="paperBody">
+            <!-- ✨ Put your ~250 words here (add more <p class="p"> ... </p>) -->
+            <p class="p">Happy Valentine’s Day 🎀</p>
+            <p class="p">Even though you’re already my girlfriend, I still want to write you a real letter. When you see this latter I think you have receive the gift I hope you like it!</p>
+            <p class="p">Thank you for being with me, for your warmth, your smile, and the way you always make my day better.</p>
+            <p class="p">I love the little moments with you — the silly jokes, the quiet comfort, and the times we just exist together.</p>
+            <p class="p">No matter what kind of day it is, you make it softer and sweeter.</p>
+
+            <p class="big">I love you, Princess 💗</p>
+
+            <p class="p">Let’s keep making cute memories together — more dates, more photos, more laughs, and more hugs.</p>
+            <p class="p">You’re my favorite person, and I’m grateful for you every day.</p>
+          </div>
+
+          <p class="sign">— Ethan</p>
+        </article>
+      </div>
+
+      <p class="hint">Click the envelope to start 💌</p>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modalCard" id="modalCard" role="dialog" aria-modal="true" aria-label="Open letter confirmation">
+      <h2 class="modalTitle">Open the letter?</h2>
+      <p class="modalSub">From <b>Ethan</b> to <b>Princess</b> 💜</p>
+
+      <div class="modalBtns" id="btnArea">
+        <button class="btn yes" id="modalYes">Yes 💜</button>
+        <button class="btn no" id="modalNo">No 🙈</button>
+      </div>
+
+      <p class="modalHint">Tip: If you try “No”… it gets shy 😳</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
